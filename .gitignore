@@ -1,0 +1,24 @@
+# OS X
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+*.xcuserstate
+project.xcworkspace/
+*.tmproj
+*.xcworkspace/contents.xcworkspacedata
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Supabase
+.env
+.env.local
+
+# Artifacts (if you want to keep them out of git, but usually good to keep)
+# Artifacts/
